@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 9a186b083ea877b44b7de86f01d0553b
+guid: 98ce135515fb9494da547527dda5263b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6288528482685447717
-    second: "\uAE38\uB4DC \uBC30\uACBD_0"
+      213: -5426036506911343794
+    second: bg_battle_1510_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\uAE38\uB4DC \uBC30\uACBD_0"
+      name: bg_battle_1510_1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1376
-        height: 768
+        width: 1024
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 52e64624657554750800000000000000
-      internalID: 6288528482685447717
+      spriteID: e4b7f3b9b88d2b4b0800000000000000
+      internalID: -5426036506911343794
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\uAE38\uB4DC \uBC30\uACBD_0": 6288528482685447717
+      bg_battle_1510_1_0: -5426036506911343794
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
